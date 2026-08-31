@@ -628,6 +628,140 @@ iframe {
   font-size: 1.6rem;
 }
 
+/* ── RSVP Section ── */
+.rsvp-subtitle {
+  margin: 10px auto 0;
+  color: var(--gold);
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(1.1rem, 2.4vw, 1.35rem);
+  font-style: italic;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+.rsvp-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  width: min(460px, 90%);
+  margin: 36px auto 48px;
+}
+
+.rsvp-divider-line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  opacity: 0.55;
+}
+
+.rsvp-divider-diamond {
+  color: var(--gold);
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.rsvp-options {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: min(520px, 92%);
+  margin: 0 auto;
+}
+
+.rsvp-option {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  padding: 20px 24px;
+  border: 1px solid rgba(200, 57, 58, 0.30);
+  border-radius: 12px;
+  background: rgba(20, 3, 6, 0.55);
+  color: var(--muted);
+  cursor: pointer;
+  text-align: left;
+  transition: border-color 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.rsvp-option:hover {
+  border-color: rgba(200, 57, 58, 0.60);
+  background: rgba(30, 5, 8, 0.72);
+  box-shadow: 0 4px 24px rgba(230, 33, 23, 0.10);
+}
+
+.rsvp-option.active {
+  border-color: var(--gold);
+  background: rgba(42, 6, 10, 0.75);
+  box-shadow: 0 0 0 1px rgba(200, 57, 58, 0.25), 0 8px 32px rgba(230, 33, 23, 0.14);
+  color: var(--gold-soft);
+}
+
+.rsvp-radio {
+  flex: 0 0 auto;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(200, 57, 58, 0.45);
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.3s ease, background 0.3s ease;
+}
+
+.rsvp-option.active .rsvp-radio {
+  border-color: var(--gold);
+  background: linear-gradient(135deg, #9a1a20, #C8393A);
+  color: #fff;
+}
+
+.rsvp-radio svg {
+  width: 18px;
+  height: 18px;
+  display: none;
+}
+
+.rsvp-option.active .rsvp-radio svg {
+  display: block;
+}
+
+.rsvp-label {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(1.05rem, 2.2vw, 1.25rem);
+  font-style: italic;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.rsvp-footer {
+  margin-top: 52px;
+  text-align: center;
+}
+
+.rsvp-emoji {
+  display: block;
+  font-size: 3.2rem;
+  line-height: 1;
+  animation: emojiBounce 1.8s ease-in-out infinite;
+}
+
+.rsvp-thanks {
+  margin: 18px auto 0;
+  max-width: 400px;
+  color: var(--gold-soft);
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(1.15rem, 2.5vw, 1.35rem);
+  font-weight: 500;
+  line-height: 1.7;
+}
+
+@keyframes emojiBounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+
 .reveal {
   opacity: 0;
   transform: translateY(36px);

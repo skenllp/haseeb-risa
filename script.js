@@ -100,3 +100,19 @@ window.addEventListener("scroll", updateProgress, { passive: true });
 updateCountdown();
 updateProgress();
 window.setInterval(updateCountdown, 1000);
+
+// ── RSVP toggle ──
+const rsvpYes = document.getElementById("rsvpYes");
+const rsvpNo  = document.getElementById("rsvpNo");
+
+if (rsvpYes && rsvpNo) {
+  function setRsvp(selected, other) {
+    selected.classList.add("active");
+    selected.setAttribute("aria-pressed", "true");
+    other.classList.remove("active");
+    other.setAttribute("aria-pressed", "false");
+  }
+  rsvpYes.addEventListener("click", () => setRsvp(rsvpYes, rsvpNo));
+  rsvpNo.addEventListener("click",  () => setRsvp(rsvpNo,  rsvpYes));
+}
+

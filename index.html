@@ -192,16 +192,35 @@
     </section>
 
     <section class="section rsvp reveal" id="rsvp">
-      <p class="overline">Kindly Respond</p>
-      <h2>RSVP</h2>
-      <article class="message-card">
-        <div class="star" aria-hidden="true">✦</div>
-        <p>Please send your RSVP to confirm your attendance.</p>
-        <a class="gold-button" href="https://wa.me/971567343501" target="_blank" rel="noreferrer">
-          <span aria-hidden="true">📲</span> WhatsApp +971 56 734 3501
-        </a>
-        <div class="ornament" aria-hidden="true">✦ ✦ ✦</div>
-      </article>
+      <p class="overline">Join Us</p>
+      <h2>Will You Attend?</h2>
+      <p class="rsvp-subtitle">Your presence will be much appreciated</p>
+
+      <div class="rsvp-divider" aria-hidden="true">
+        <span class="rsvp-divider-line"></span>
+        <span class="rsvp-divider-diamond">✦</span>
+        <span class="rsvp-divider-line"></span>
+      </div>
+
+      <div class="rsvp-options" role="group" aria-label="Attendance options">
+        <button class="rsvp-option rsvp-yes active" id="rsvpYes" type="button" aria-pressed="true">
+          <span class="rsvp-radio" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </span>
+          <span class="rsvp-label">Yes, In Sha Allah! 😍</span>
+        </button>
+        <button class="rsvp-option rsvp-no" id="rsvpNo" type="button" aria-pressed="false">
+          <span class="rsvp-radio" aria-hidden="true"></span>
+          <span class="rsvp-label">Unfortunately, I can't make it</span>
+        </button>
+      </div>
+
+      <div class="rsvp-footer">
+        <span class="rsvp-emoji">🎉</span>
+        <p class="rsvp-thanks">Jazakallah Khair! We look forward to celebrating with you!</p>
+      </div>
     </section>
 
     <footer class="footer reveal">
