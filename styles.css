@@ -545,6 +545,10 @@ body.locked {
   text-align: left;
 }
 
+.venue-card--house {
+  margin-top: 32px;
+}
+
 .venue-card>div {
   display: grid;
   align-content: center;
