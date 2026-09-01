@@ -102,8 +102,11 @@ updateProgress();
 window.setInterval(updateCountdown, 1000);
 
 // ── RSVP toggle ──
-const rsvpYes = document.getElementById("rsvpYes");
-const rsvpNo  = document.getElementById("rsvpNo");
+const rsvpYes  = document.getElementById("rsvpYes");
+const rsvpNo   = document.getElementById("rsvpNo");
+const rsvpSend = document.getElementById("rsvpSend");
+const rsvpName = document.getElementById("rsvpName");
+const rsvpFooter = document.getElementById("rsvpFooter");
 
 if (rsvpYes && rsvpNo) {
   function setRsvp(selected, other) {
@@ -116,3 +119,22 @@ if (rsvpYes && rsvpNo) {
   rsvpNo.addEventListener("click",  () => setRsvp(rsvpNo,  rsvpYes));
 }
 
+if (rsvpSend) {
+  rsvpSend.addEventListener("click", () => {
+    const attending = rsvpYes && rsvpYes.classList.contains("active");
+    const name = (rsvpName && rsvpName.value.trim()) || "";
+    const greeting = name ? `Hi, I'm ${name}. ` : "Hi! ";
+    const response = attending
+      ? "Yes, In Sha Allah, I will attend your wedding! 😍"
+      : "Unfortunately, I won't be able to make it. 😔";
+    const message = encodeURIComponent(`${greeting}${response}`);
+    const phone = "971567343501";
+    window.open(`https://wa.me/${phone}?text=${message}`, "_blank");
+
+    // Show the thank-you footer
+    if (rsvpFooter) {
+      rsvpFooter.style.display = "";
+      rsvpFooter.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+  });
+}
